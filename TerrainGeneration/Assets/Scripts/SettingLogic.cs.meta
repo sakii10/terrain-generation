@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: af311cd79ddffe345ac8df6291f2fa5d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - terrain: {fileID: 1556111984080540019, guid: 276756059ceb2f349aa9f89e5229e159, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
